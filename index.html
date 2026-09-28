@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pakistan Weather App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card">
+  <h2>🇵🇰 Pakistan Weather</h2>
+  <p class="small">Geocode + OpenWeatherMap</p>
+
+  <select id="citySelect">
+    <option value="Lahore">Lahore</option>
+    <option value="Karachi">Karachi</option>
+    <option value="Islamabad">Islamabad</option>
+    <option value="Multan">Multan</option>
+    <option value="Faisalabad">Faisalabad</option>
+    <option value="Peshawar">Peshawar</option>
+    <option value="Quetta">Quetta</option>
+    <option value="Sialkot">Sialkot</option>
+    <option value="Gujranwala">Gujranwala</option>
+    <option value="Bahawalpur">Bahawalpur</option>
+  </select>
+
+  <button onclick="startWeather()">Weather Dekho</button>
+  <p id="status" class="small"></p>
+
+  <div id="weatherBox">
+    <h2 id="cityName"></h2>
+    <p id="temp"></p>
+    <p id="desc"></p>
+    <div class="info">
+      <div><b id="hum"></b><br><span class="small">Humidity</span></div>
+      <div><b id="wind"></b><br><span class="small">Wind</span></div>
+      <div><b id="lat"></b>,<b id="lon"></b><br><span class="small">Lat/Lon</span></div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
