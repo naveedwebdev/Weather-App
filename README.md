@@ -45,7 +45,7 @@ A responsive Weather App built using **HTML, CSS, and JavaScript** that allows u
 **Muhammad Naveed**
 
 - GitHub: [@naveedwebdev](https://github.com/naveedwebdev)
-- Portfolio: [Visit Portfolio](https://naveedwebdev.github.io/)
+
 
 ## 📄 License
 
